@@ -1,0 +1,12 @@
+{
+  "noi_dung": {
+    "product_id": "vat01gtgt",
+    "latest_version": "1.0.0",
+    "release_date": "2026-12-15",
+    "release_notes": "Inv-Tax-Desk 1.0.0 — bản phát hành đầu tiên qua GitHub.\n- Tải tệp Inv-Tax-Desk-Setup-1.0.0.exe bên dưới rồi chạy để cài (không cần quyền quản trị). Từ bản sau, app tự báo khi có bản mới.\n- Nếu Windows hiện «Windows protected your PC»: bấm «More info» rồi «Run anyway».\n- Dữ liệu và giấy phép đang có trên máy được giữ nguyên.\n- Từ ngày 31/12/2026, app yêu cầu kích hoạt xác thực hai lớp khi mở: nên kích hoạt sớm.",
+    "download_url": "https://github.com/tienkt5k7-lang/InvTax-Iglocal/releases/download/v1.0.0/Inv-Tax-Desk-Setup-1.0.0.exe",
+    "sha256": "bee830e56d8b6f7cb5eefdab6b3d5a92115772ce5e17d081df4239ea48479fb3",
+    "min_app_version": ""
+  },
+  "chu_ky": "gIUob52g6P0_fI71Fd2Q5mxdBAMjEa9Jwv1u10bzJ6DBvpcjBhie7ihcA2fR0uRyy7xXiDaGdWMwOBmbSndnCw=="
+}
