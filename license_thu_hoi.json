@@ -2,12 +2,10 @@
   "noi_dung": {
     "v": 1,
     "product_id": "vat01gtgt",
-    "phien_ban": 3,
-    "cap_nhat_luc": "2026-12-15T16:27:16",
+    "phien_ban": 4,
+    "cap_nhat_luc": "2026-12-15T16:29:52",
     "ma_may": [],
-    "license_id": [
-      "0f7fdbd4fc83489a9314aceedfdac8cc"
-    ]
+    "license_id": []
   },
-  "chu_ky": "9X_56hb0yCCNReWIatKjm0hRS1fWSxCjvL-K3H8ZpRRaHlQe4ZgGNs4OrN_NgKngL69fmhebgxZ1pVumCvpEAg=="
+  "chu_ky": "ZNH9eSnbyrsy2Ky6UcDqkc9TbeuSDlTU-eKrm8yaDuNvnmmX-7SCI8kc8ygvrNcGXiuGNPZyjWZU9Sw7TZ67DA=="
 }
