@@ -2,16 +2,22 @@
   "noi_dung": {
     "v": 1,
     "product_id": "vat01gtgt",
-    "phien_ban": 2,
-    "cap_nhat_luc": "2026-12-17T08:44:19",
+    "phien_ban": 3,
+    "cap_nhat_luc": "2026-12-22T23:12:34",
     "muc": [
       {
         "license_id": "e4c05c773fc54ad9a6e79681de2c4c2d",
         "kieu": "dat_han",
         "han": "2027-01-31",
         "ghi_chu": ""
+      },
+      {
+        "license_id": "ae005386ac5c4d6dafb36a32778c0066",
+        "kieu": "dat_han",
+        "han": "2026-12-23",
+        "ghi_chu": ""
       }
     ]
   },
-  "chu_ky": "KMmcij6DSYgEgSOVg3JqnztkVONCt5w1-FzJ871-9-_BvWvsPT7gmVq_mQKdc_VPfcxXwLBdGlFKgpfLkY-WBA=="
+  "chu_ky": "p_aehMEivRX9gCD4tjCTcB-0QdsDCtqmU4cmBMvFcOmPw8cddJlJ019ZWWRb2DDY08n66TRqLpXPezzMWl-QBQ=="
 }
